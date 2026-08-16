@@ -18,6 +18,7 @@ mongoose.connection.on('disconnected', () => {
 
 // Load the Trip model
 require('./travlr');
+require('./user');
 
 process.on('SIGINT', async () => {
     await mongoose.connection.close();

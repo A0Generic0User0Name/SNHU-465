@@ -2,9 +2,12 @@
 
   <div class="row mb-3">
     <div class="col-12">
-      <button (click)="addTrip()" class="btn btn-info">
-        Add Trip
-      </button>
+      <button
+  *ngIf="isLoggedIn()"
+  (click)="addTrip()"
+  class="btn btn-info">
+  Add Trip
+</button>
     </div>
   </div>
 
